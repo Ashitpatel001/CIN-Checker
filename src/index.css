@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --color-ink: #14213d;
+  --color-ink-muted: #4a5568;
+  --color-surface: #ffffff;
+  --color-surface-subtle: #f8fafc;
+  --color-border: #dce3ee;
+  --color-primary: #1f4fd8;
+  --color-primary-hover: #183eb0;
+
+  --color-valid: #146c43;
+  --color-valid-bg: #eef8f2;
+  --color-valid-border: #b7e1c8;
+
+  --color-check: #8a5a00;
+  --color-check-bg: #fef7e6;
+  --color-check-border: #f3d793;
+
+  --color-invalid: #b42318;
+  --color-invalid-bg: #fef2f2;
+  --color-invalid-border: #f6c2be;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background-color: var(--color-surface);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    margin: 0;
+    min-width: 320px;
+    background-color: var(--color-surface);
+    color: var(--color-ink);
+    line-height: 1.5;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+}
