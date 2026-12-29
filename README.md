@@ -2,7 +2,7 @@
 
 A fast, client-side validator and segment decoder for Indian **Corporate Identification Numbers (CIN)** and **Limited Liability Partnership Identification Numbers (LLPIN)**.
 
-> **Format check only — not legal advice and not an MCA registry lookup.**  
+> **Format check only - not legal advice and not an MCA registry lookup.**  
 > A valid format does not prove that a company or LLP exists, is active, has not shifted states, or is compliant. Always verify live entity records on the official [MCA Master Data portal](https://www.mca.gov.in/content/mca/global/en/mca/master-data/MDS.html).
 
 ---
